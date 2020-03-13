@@ -1,24 +1,24 @@
-**# What is Software Development Methodologies?**
+# **What is Software Development Methodologies?**
 
 Software Development Methodologies help you in doing the work efficiently by choosing different methods for your team. It depends upon the company team size, goals and other factors. There are few methods we use for delivering the project on time.
 
-**1. WATERFALL**
-**2. AGILE**
-**3. SCRUM**
-**4. LEAN**
+1. **WATERFALL**
+2. **AGILE**
+3. **SCRUM**
+4. **LEAN**
 
-**## Conceptual idea on basic of scrum and agile project management.**
+## **Conceptual idea on basic of scrum and agile project management.**
 
-**1. Agile Project Management:**
+1. **Agile Project Management:**
 Agile is used to deliver software project on time in working condition and fully tested. It is more focused on strengths and efficiency of the team. It is highly recommended by the client because in agile method if he wants to change any feature of software then he can do it by telling the developer. In this internal feedback, client and different department review are considered to maintain work efficiency and solve any issues.
 
-**2. Scrum Project Management: **
+2. **Scrum Project Management:**
 Scrum is a part of agile but it is more flexible and mostly used because teams are broken down into small groups with the goal that they have to deliver on time and it has more successful rate. It is modern way of agile to do work with flexibility and showcase the software regularly. Meetings play an important role and demos take place to follow progress and gather feedback.
 
-**## Explain Sprint?**
+## **Explain Sprint?**
 A Sprint help the team and developers to work more efficiently and faster to deliver the project. Sprints are used in Agile and Scrum project management more often because the groups and goals are broken down to solve issues with flexibility. 
 
-**## Write one or two feature's user stories for the "Tinder app" using the key points? You can select any module and can write user stories for that.**
+## **Write one or two feature's user stories for the "Tinder app" using the key points? You can select any module and can write user stories for that.**
 
 **1.** This review was given by **Neelavbarai** and he was from **Kolkata,India**. 
 This is not just a review but also my love story. I installed tinder last year near June and never took it seriously, I used to just swipe and look at profiles of beautiful girls, marked like on all of them and got few good responses also but nothing serious happened. Then one day one girl replied and now she is love of my life.
